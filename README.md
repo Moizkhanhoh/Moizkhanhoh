@@ -1,16 +1,31 @@
-## Hi there 👋
+# Moiz Ahmad
 
-<!--
-**Moizkhanhoh/Moizkhanhoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support Specialist based in Chadderton, England, UK.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- MSc IT with Cloud Computing, University of the West of Scotland (UWS) — final viva completed
+- BS Computer Science, FAST
+- Experience in IT Support at Askari Bank
+- Open to entry-level IT Support roles in the UK
+
+## Skills
+
+- Technical Support
+- Troubleshooting
+- Python
+- SQL
+- Windows
+- Microsoft 365 basics
+- Cloud concepts
+
+## MSc project
+
+**ML-Based Task Classification for Just-in-Time AWS S3 and EC2 Access Control**
+
+A local synthetic simulation built with Python, scikit-learn, and Streamlit.
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/moiz-ahmad-698060231
+- GitHub: https://github.com/Moizkhanhoh
